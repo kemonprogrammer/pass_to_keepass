@@ -106,8 +106,8 @@ def _parse_pass_content(content: str, default_username: str) -> dict:
                 url = value_clean
             elif key_clean:
                 attributes[key_clean] = value_clean
-                continue
-        note_lines.append(line)
+        else:
+            note_lines.append(line)
 
     return {
         'password': password,
